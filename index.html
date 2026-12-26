@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Canal Cero — En Vivo</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background-color: #0b0b0e;
+      color: #f4f4f8;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+    header {
+      background-color: #121218;
+      padding: 12px 24px;
+      border-bottom: 1px solid #23232e;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .marca {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .marca img {
+      height: 44px;
+      width: auto;
+      border-radius: 6px;
+      background: #ffffff;
+      padding: 2px 6px;
+    }
+    .en-vivo {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.85rem;
+      font-weight: bold;
+      color: #ff3b3b;
+      letter-spacing: 1px;
+    }
+    .punto {
+      width: 10px;
+      height: 10px;
+      background-color: #ff3b3b;
+      border-radius: 50%;
+    }
+    main {
+      max-width: 1000px;
+      width: 100%;
+      margin: 28px auto;
+      padding: 0 16px;
+      flex: 1;
+    }
+    .pantalla {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #000;
+      border: 1px solid #23232e;
+      border-radius: 10px;
+      overflow: hidden;
+    }
+    .pantalla iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+    .guia {
+      margin-top: 24px;
+      background: #121218;
+      border: 1px solid #23232e;
+      border-radius: 10px;
+      padding: 20px;
+    }
+    .guia h2 {
+      font-size: 1rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: #a0a0b5;
+      margin-bottom: 14px;
+    }
+    .programa {
+      display: flex;
+      gap: 16px;
+      padding: 10px 0;
+      border-top: 1px solid #1e1e28;
+      font-size: 0.95rem;
+    }
+    .hora { font-weight: bold; color: #ffffff; min-width: 85px; }
+    footer {
+      text-align: center;
+      padding: 18px;
+      font-size: 0.8rem;
+      color: #66667a;
+      border-top: 1px solid #1a1a22;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="marca">
+      <img src="logo-canal-cero.png" alt="Logo Canal Cero">
+      <strong>CANAL CERO</strong>
+    </div>
+    <div class="en-vivo"><span class="punto"></span> EN VIVO</div>
+  </header>
+
+  <main>
+    <div class="pantalla">
+      <iframe
+        src="https://player.twitch.tv/?channel=andre08monge&parent=localhost"
+        allowfullscreen>
+      </iframe>
+    </div>
+
+    <section class="guia">
+      <h2>Programación</h2>
+      <div class="programa"><span class="hora">4:00 PM</span><span>Inicio de señal</span></div>
+      <div class="programa"><span class="hora">5:00 PM</span><span>Videos y especiales</span></div>
+      <div class="programa"><span class="hora">6:30 PM</span><span>Transmisión en directo</span></div>
+    </section>
+  </main>
+
+  <footer>Canal Cero — Señal Digital</footer>
+
+</body>
+</html>
